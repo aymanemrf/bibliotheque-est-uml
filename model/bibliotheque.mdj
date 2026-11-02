@@ -1126,6 +1126,24 @@
 											"height": 13,
 											"text": "+retourner()",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGhnmiGsoDSMYs=",
+											"_parent": {
+												"$ref": "AAAAAAGhWVPB/shEmNg="
+											},
+											"model": {
+												"$ref": "AAAAAAGhnmiGpIDPa0I="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 501,
+											"top": 456,
+											"width": 85.1572265625,
+											"height": 13,
+											"text": "+dateEmprunt",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
@@ -1133,7 +1151,7 @@
 									"left": 496,
 									"top": 449,
 									"width": 95.1572265625,
-									"height": 10
+									"height": 25
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -1157,7 +1175,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 501,
-											"top": 464,
+											"top": 479,
 											"width": 85.1572265625,
 											"height": 13,
 											"text": "+emprunter()",
@@ -1175,7 +1193,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 501,
-											"top": 479,
+											"top": 494,
 											"width": 85.1572265625,
 											"height": 13,
 											"text": "+retourner()",
@@ -1185,7 +1203,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 496,
-									"top": 459,
+									"top": 474,
 									"width": 95.1572265625,
 									"height": 38
 								},
@@ -1351,6 +1369,15 @@
 								"$ref": "AAAAAAGhWVPB/cg8s2g="
 							},
 							"name": "retourner()",
+							"type": ""
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGhnmiGpIDPa0I=",
+							"_parent": {
+								"$ref": "AAAAAAGhWVPB/cg8s2g="
+							},
+							"name": "dateEmprunt",
 							"type": ""
 						}
 					],
